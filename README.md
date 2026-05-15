@@ -92,4 +92,4 @@ This project is licensed under the MIT License.
 
 ---
 
-**Built by Antigravity for the Sovereign Data Future.**
+**Built by Ananthapadmanabhan for the Sovereign Data Future.**
